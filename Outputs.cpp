@@ -28,6 +28,11 @@ namespace Lcd {
   }
 
   void begin() {
+    // Freenove LCD backpacks come as 0x27 or 0x3F: use whichever answers.
+    Wire.beginTransmission(Config::LCD_ADDRESS);
+    if (Wire.endTransmission() != 0) {
+      device = LiquidCrystal_I2C(Config::LCD_ADDRESS_ALT, 16, 2);
+    }
     device.init();
     device.backlight();
   }
