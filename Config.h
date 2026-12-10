@@ -8,7 +8,7 @@
 // ======================= BUILD TARGET =======================
 //   1 = Wokwi simulation   0 = real Freenove hardware
 // This single switch selects the matrix driver and the sensor directions.
-#define BUILD_FOR_WOKWI 1
+#define BUILD_FOR_WOKWI 0
 // ============================================================
 
 // Matrix driver backend:
